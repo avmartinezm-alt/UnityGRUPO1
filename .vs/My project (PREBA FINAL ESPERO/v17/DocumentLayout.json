@@ -1,0 +1,367 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|c:\\users\\pc\\my project (preba final espero\\assets\\dialogos\\dialogoefectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\dialogos\\dialogoefectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\scenes\\autos\\rutacoche.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\autos\\rutacoche.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\scenes\\autos\\rutacochenpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\autos\\rutacochenpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\scenes\\autos\\dialogosauto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\autos\\dialogosauto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\scenes\\aula\\scripts aula\\dialogosaula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\aula\\scripts aula\\dialogosaula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\dialogos\\decisionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\dialogos\\decisionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\dialogos\\controladorefectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\dialogos\\controladorefectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\drunkcolorpulse\\drunkcolorpulse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\drunkcolorpulse\\drunkcolorpulse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\dialogos\\iniciosimulacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\dialogos\\iniciosimulacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Autos\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\AutoDriveRuta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Autos\\AutoDriveRuta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\ezereal assets\\ezereal car controller\\scripts\\ezerealcarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\ezereal assets\\ezereal car controller\\scripts\\ezerealcarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Aula\\Scripts Aula\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Aula\\Scripts Aula\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts Aula\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\DialogosAula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts Aula\\DialogosAula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\dialogos\\dialogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\dialogos\\dialogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\script\\caminarnpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\caminarnpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\script\\mirarmouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\mirarmouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\script\\move.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\move.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Dialogos\\NewBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\assets\\script\\efectomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7878ADFD-D6FB-DFAC-B2D7-1F94DD784965}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\efectomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\Spawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts Aula\\Spawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RutaCocheNPC.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\RutaCocheNPC.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Autos\\RutaCocheNPC.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\RutaCocheNPC.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Autos\\RutaCocheNPC.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T17:23:35.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DialogosAuto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\DialogosAuto.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Autos\\DialogosAuto.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\DialogosAuto.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Autos\\DialogosAuto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T17:12:42.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DialogosAula.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Aula\\Scripts Aula\\DialogosAula.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Aula\\Scripts Aula\\DialogosAula.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Aula\\Scripts Aula\\DialogosAula.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Aula\\Scripts Aula\\DialogosAula.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAewCgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T17:00:30.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ControladorEfectos.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\ControladorEfectos.cs",
+              "RelativeDocumentMoniker": "Assets\\Dialogos\\ControladorEfectos.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\ControladorEfectos.cs",
+              "RelativeToolTip": "Assets\\Dialogos\\ControladorEfectos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:26:45.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DrunkColorPulse.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\DrunkColorPulse\\DrunkColorPulse.cs",
+              "RelativeDocumentMoniker": "Assets\\DrunkColorPulse\\DrunkColorPulse.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\DrunkColorPulse\\DrunkColorPulse.cs",
+              "RelativeToolTip": "Assets\\DrunkColorPulse\\DrunkColorPulse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T01:00:31.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RutaCoche.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\RutaCoche.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Autos\\RutaCoche.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\RutaCoche.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Autos\\RutaCoche.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T23:54:57.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NewBehaviourScript.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\NewBehaviourScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Autos\\NewBehaviourScript.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\NewBehaviourScript.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Autos\\NewBehaviourScript.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T23:51:52.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AutoDriveRuta.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\AutoDriveRuta.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Autos\\AutoDriveRuta.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Autos\\AutoDriveRuta.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Autos\\AutoDriveRuta.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T04:47:54.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EzerealCarController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Ezereal Assets\\Ezereal Car Controller\\Scripts\\EzerealCarController.cs",
+              "RelativeDocumentMoniker": "Assets\\Ezereal Assets\\Ezereal Car Controller\\Scripts\\EzerealCarController.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Ezereal Assets\\Ezereal Car Controller\\Scripts\\EzerealCarController.cs",
+              "RelativeToolTip": "Assets\\Ezereal Assets\\Ezereal Car Controller\\Scripts\\EzerealCarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T04:44:23.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NewBehaviourScript.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Aula\\Scripts Aula\\NewBehaviourScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Aula\\Scripts Aula\\NewBehaviourScript.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scenes\\Aula\\Scripts Aula\\NewBehaviourScript.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Aula\\Scripts Aula\\NewBehaviourScript.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:30:00.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NewBehaviourScript.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\NewBehaviourScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts Aula\\NewBehaviourScript.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\NewBehaviourScript.cs",
+              "RelativeToolTip": "Assets\\Scripts Aula\\NewBehaviourScript.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:29:27.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DialogosAula.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\DialogosAula.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts Aula\\DialogosAula.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\DialogosAula.cs",
+              "RelativeToolTip": "Assets\\Scripts Aula\\DialogosAula.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:26:34.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Spawn.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\Spawn.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts Aula\\Spawn.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Scripts Aula\\Spawn.cs",
+              "RelativeToolTip": "Assets\\Scripts Aula\\Spawn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T16:29:16.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DialogoEfectos.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\DialogoEfectos.cs",
+              "RelativeDocumentMoniker": "Assets\\Dialogos\\DialogoEfectos.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\DialogoEfectos.cs",
+              "RelativeToolTip": "Assets\\Dialogos\\DialogoEfectos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:09:19.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InicioSimulacion.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\InicioSimulacion.cs",
+              "RelativeDocumentMoniker": "Assets\\Dialogos\\InicioSimulacion.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\InicioSimulacion.cs",
+              "RelativeToolTip": "Assets\\Dialogos\\InicioSimulacion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:18:31.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NewBehaviourScript.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\NewBehaviourScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Dialogos\\NewBehaviourScript.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\NewBehaviourScript.cs",
+              "RelativeToolTip": "Assets\\Dialogos\\NewBehaviourScript.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:42:38.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DecisionManager.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\DecisionManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Dialogos\\DecisionManager.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\DecisionManager.cs",
+              "RelativeToolTip": "Assets\\Dialogos\\DecisionManager.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:15:29.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dialogo.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\Dialogo.cs",
+              "RelativeDocumentMoniker": "Assets\\Dialogos\\Dialogo.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Dialogos\\Dialogo.cs",
+              "RelativeToolTip": "Assets\\Dialogos\\Dialogo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:04:51.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EfectoMovimiento.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Script\\EfectoMovimiento.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\EfectoMovimiento.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Script\\EfectoMovimiento.cs",
+              "RelativeToolTip": "Assets\\Script\\EfectoMovimiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T06:00:20.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CaminarNPC.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Script\\CaminarNPC.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CaminarNPC.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Script\\CaminarNPC.cs",
+              "RelativeToolTip": "Assets\\Script\\CaminarNPC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T05:09:38.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Mirarmouse.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Script\\Mirarmouse.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Mirarmouse.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Script\\Mirarmouse.cs",
+              "RelativeToolTip": "Assets\\Script\\Mirarmouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T04:22:45.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Move.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Script\\Move.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Move.cs",
+              "ToolTip": "C:\\Users\\PC\\My project (PREBA FINAL ESPERO\\Assets\\Script\\Move.cs",
+              "RelativeToolTip": "Assets\\Script\\Move.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T03:05:12.87Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
